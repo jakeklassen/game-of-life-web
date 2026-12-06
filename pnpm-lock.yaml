@@ -4211,7 +4211,7 @@ snapshots:
       babel-generator: 6.26.1
       babel-helpers: 6.24.1(supports-color@6.1.0)
       babel-messages: 6.23.0
-      babel-register: 6.26.0
+      babel-register: 6.26.0(supports-color@6.1.0)
       babel-runtime: 6.26.0
       babel-template: 6.26.0(supports-color@6.1.0)
       babel-traverse: 6.26.0(supports-color@6.1.0)
@@ -4575,7 +4575,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  babel-register@6.26.0:
+  babel-register@6.26.0(supports-color@6.1.0):
     dependencies:
       babel-core: 6.26.3(supports-color@6.1.0)
       babel-runtime: 6.26.0
